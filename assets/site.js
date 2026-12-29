@@ -1,6 +1,12 @@
 (() => {
  'use strict';
  const get=(s,root=document)=>root.querySelector(s);
+ // Bookmarks from before About moved off the publications page.
+ if(get('.home')){
+   const oldAbout=()=>{if(location.hash==='#about')location.replace('about.html')};
+   if(location.hash==='#about')return oldAbout();
+   window.addEventListener('hashchange',oldAbout);
+ }
  function bindCopy(root){
    const btn=get('.copy',root), box=get('pre',root), message=get('[role="status"]',root);
    btn.hidden=false;
