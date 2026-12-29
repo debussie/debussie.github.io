@@ -58,23 +58,39 @@ function treeGraphic(tree,angle=.665,tilt=.42){
     <g id="treeLines">${lines}</g><use href="#treeLines" filter="url(#blur)" opacity=".65"/>${nodes}`,
     'An illustrative Euclidean minimum spanning tree connecting '+points.length+' points in the unit cube.');
 }
-const root=document.getElementById('interactive');
-root.innerHTML=`<figure class="demo" style="padding:0;overflow:hidden">
+const initialSeed=831;
+function stats(tree){
+ const length=tree.edges.reduce((sum,[a,b])=>sum+Math.hypot(...tree.points[a].map((x,i)=>x-tree.points[b][i])),0);
+ return `${tree.points.length} points · ${tree.edges.length} edges · length ${length.toFixed(4)}`;
+}
+if(typeof document==='undefined'){
+ module.exports=()=>{
+   const first=sampleTree(initialSeed);
+   return `<figure class="demo" style="padding:0;overflow:hidden">
 <div style="background:radial-gradient(ellipse,#102c49,#080f1c 80%);color:#e7faff;padding:14px 4% 21px">
-<div tabindex="0" id="tree" aria-label="Rotate the tree by dragging or using the left and right arrow keys" style="max-width:530px;margin:auto;touch-action:pan-y;cursor:grab;user-select:none;outline-offset:0"></div>
-<div style="text-align:center;font-size:14px;letter-spacing:.02em;color:#cadcef" id="counts" aria-live="polite"></div></div>
-<div style="padding:20px 4% 22px"><div class="toggles">
+<div id="tree" style="max-width:530px;margin:auto;touch-action:pan-y;user-select:none;outline-offset:0">${treeGraphic(first)}</div>
+<div style="text-align:center;font-size:14px;letter-spacing:.02em;color:#cadcef" id="counts" aria-live="polite">${stats(first)}</div></div>
+<div style="padding:20px 4% 22px"><div class="toggles" hidden>
 <label for="points">Sample size</label>
 <select id="points"><option>32</option><option>64</option><option selected>128</option><option>256</option></select>
 <button id="resample">Resample</button><button id="rotate">Rotate</button></div>
-<figcaption>Drag to rotate the cube, or use the left and right arrow keys. Each sample uses Prim’s algorithm to connect points in the unit cube. The length is the sum of the three-dimensional edge lengths in units of the cube’s side. A finite sample illustrates the construction and cannot establish the limiting bound.</figcaption></div></figure>`;
+<figcaption><span class="js-hint" hidden>Drag to rotate the cube, or use the left and right arrow keys. </span>Each sample uses Prim’s algorithm to connect points in the unit cube. The length is the sum of the three-dimensional edge lengths in units of the cube’s side. A finite sample illustrates the construction and cannot establish the limiting bound.</figcaption></div></figure>`;
+ };
+ return;
+}
+const root=document.getElementById('interactive');
+if(!root)return;
+root.querySelectorAll('[hidden]').forEach(n=>n.hidden=false);
 const el=root.querySelector('#tree'),size=root.querySelector('select');
-let angle=.665,seed=831,tree,pos,frame;
+let angle=.665,seed=initialSeed,tree=sampleTree(initialSeed),pos,frame;
+el.tabIndex=0;
+el.style.cursor='grab';
+el.setAttribute('role','group');
+el.setAttribute('aria-label','Rotate the tree by dragging or using the left and right arrow keys');
 function draw(){el.innerHTML=treeGraphic(tree,angle)}
 function update(){
  tree=sampleTree(seed,Number(size.value));
- const length=tree.edges.reduce((sum,[a,b])=>sum+Math.hypot(...tree.points[a].map((x,i)=>x-tree.points[b][i])),0);
- root.querySelector('#counts').textContent=`${tree.points.length} points · ${tree.edges.length} edges · length ${length.toFixed(4)}`;
+ root.querySelector('#counts').textContent=stats(tree);
  draw();
 }
 function rotate(delta){angle+=delta;cancelAnimationFrame(frame);frame=requestAnimationFrame(draw)}
@@ -85,5 +101,5 @@ el.onpointerdown=e=>{pos=e.clientX;el.setPointerCapture(e.pointerId)};
 el.onpointermove=e=>{if(pos!==undefined){rotate((e.clientX-pos)*.012);pos=e.clientX}};
 el.onpointerup=el.onpointercancel=el.onlostpointercapture=()=>{pos=undefined};
 el.onkeydown=e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();rotate(e.key==='ArrowLeft'?-.15:.15)}};
-update();
+if(Number(size.value)!==tree.points.length)update();
 })();

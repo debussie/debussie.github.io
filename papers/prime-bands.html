@@ -14,7 +14,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"The limits of independent prime bands in the Granville–Lumley sieve","description":"Four independently shifted prime bands come within 1.5 × 10⁻⁹⁹ of the supremum for the specified averaging method. The general optimization problem remains open.","author":{"@type":"Person","name":"Kenny Choi","sameAs":["https://orcid.org/0009-0005-0184-8323","https://github.com/debussie","https://x.com/kennyhchoi"]},"datePublished":"2026-12-27","identifier":"https://doi.org/10.5281/zenodo.25702684","sameAs":"https://doi.org/10.5281/zenodo.25702684","keywords":["Analytic number theory","Prime numbers","Sieve theory","Granville–Lumley constant","Primes in short intervals","Primorials","Extremal problems","Computer-assisted proofs","Interval arithmetic"],"creativeWorkStatus":"Preprint","version":"1.0","encoding":{"@type":"MediaObject","contentUrl":"https://zenodo.org/records/25702684/files/Prime_Bands_v1.pdf","encodingFormat":"application/pdf"}}</script>
 <link rel="stylesheet" href="../assets/site.css">
 <script defer src="../assets/site.js"></script>
-<script defer src="../assets/bands.js"></script>
+
 </head>
 <body class="paper">
 <a class="skip" href="#main">Skip to content</a>
@@ -28,9 +28,289 @@
   <div class="author"><a href="https://orcid.org/0009-0005-0184-8323" class="" target="_blank" rel="noopener noreferrer">Kenny Choi <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10.6" fill="currentColor" stroke="none"/><g stroke="var(--bg)" stroke-width="1.55"><path d="M7.2 9v8 M10.8 7.9h2.5a4.3 4.3 0 0 1 0 8.6h-2.5z"/><circle cx="7.2" cy="6.5" r=".32"/></g></svg></a><span>Independent researcher</span></div>
   <div class="paper-links"><a href="https://zenodo.org/records/25702684/files/Prime_Bands_v1.pdf" class="primary" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h8l5 5v15H5V2zM14 2v6h5M8 13h8M8 17h5"/></svg>Read PDF</a>
    <a href="https://github.com/debussie/prime-bands" class="" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 1.4a10.8 10.8 0 0 0-3.4 21c.54.11.74-.22.74-.51v-2c-3.03.65-3.67-1.28-3.67-1.28-.48-1.24-1.2-1.57-1.2-1.57-.99-.68.07-.66.07-.66 1.1.09 1.67 1.12 1.67 1.12.97 1.66 2.55 1.18 3.17.9.1-.71.38-1.18.7-1.45-2.42-.27-4.95-1.2-4.95-5.36 0-1.18.42-2.15 1.12-2.92-.12-.27-.49-1.38.1-2.88 0 0 .91-.29 2.98 1.12a10.5 10.5 0 0 1 5.42 0c2.07-1.41 2.98-1.12 2.98-1.12.59 1.5.22 2.61.11 2.88.69.77 1.11 1.74 1.11 2.92 0 4.17-2.54 5.08-4.96 5.36.39.34.74 1 .74 2.02v2.92c0 .29.2.62.75.51A10.8 10.8 0 0 0 12 1.4z"/></svg>View code</a><a href="#cite"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-7a5 5 0 0 1 5-5M3 12h6v6H3 M14 18v-7a5 5 0 0 1 5-5M14 12h6v6h-6"/></svg>Cite</a>
-   <a href="#figure" class="figure-link">Interactive figure</a></div>
+   <a href="#figure" class="figure-link">View figure</a></div>
   <section class="finding"><h2>Summary</h2><p>Four independently shifted prime bands come within 1.5 × 10⁻⁹⁹ of the supremum for the specified averaging method. The general optimization problem remains open.</p><p>The comparison quantifies what an extra independent shift can buy. It leaves open the gains from different sieve constructions.</p></section>
-  <section id="figure"><h2>Shift two groups of primes</h2><div id="interactive" data-slug="prime-bands"><noscript>Enable JavaScript for the interactive example. The full paper and code are linked above.</noscript></div></section>
+  <section id="figure" aria-labelledby="fig-title"><h2 id="fig-title">Which positions survive both bands?</h2><figure class="plate pb">
+    <div class="pb-key">
+      <div>
+        <svg class="pb-mark pb-top" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">k</text>
+  </svg>
+        <div><span><i>k</i> + 5</span> Test with 2 and 3</div>
+      </div><div>
+        <svg class="pb-mark pb-bottom" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">k</text>
+  </svg>
+        <div><span><i>k</i> + 8</span> Test with 5 and 7</div>
+      </div>
+      <div><svg class="pb-mark pb-top pb-bottom" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+    <circle cx="27" cy="27" r="18.7"/>
+    <text x="27" y="33.5" text-anchor="middle">k</text>
+  </svg>
+        <div><span>10 of 50</span> Pass both tests</div>
+      </div>
+    </div>
+    <div class="pb-grid" role="img" aria-label="Of 50 positions, 17 pass the first test (upper arc) and 34 pass the second (lower arc). Positions 0, 8, 14, 18, 24, 26, 30, 36, 38 and 44 pass both."><svg class="pb-mark pb-top pb-bottom" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+    <circle cx="27" cy="27" r="18.7"/>
+    <text x="27" y="33.5" text-anchor="middle">0</text>
+  </svg><svg class="pb-mark pb-bottom" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">1</text>
+  </svg><svg class="pb-mark pb-top" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">2</text>
+  </svg><svg class="pb-mark pb-bottom" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">3</text>
+  </svg><svg class="pb-mark pb-bottom" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">4</text>
+  </svg><svg class="pb-mark pb-bottom" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">5</text>
+  </svg><svg class="pb-mark pb-top" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">6</text>
+  </svg><svg class="pb-mark" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">7</text>
+  </svg><svg class="pb-mark pb-top pb-bottom" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+    <circle cx="27" cy="27" r="18.7"/>
+    <text x="27" y="33.5" text-anchor="middle">8</text>
+  </svg><svg class="pb-mark pb-bottom" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">9</text>
+  </svg><svg class="pb-mark pb-bottom" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">10</text>
+  </svg><svg class="pb-mark pb-bottom" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">11</text>
+  </svg><svg class="pb-mark pb-top" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">12</text>
+  </svg><svg class="pb-mark" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">13</text>
+  </svg><svg class="pb-mark pb-top pb-bottom" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+    <circle cx="27" cy="27" r="18.7"/>
+    <text x="27" y="33.5" text-anchor="middle">14</text>
+  </svg><svg class="pb-mark pb-bottom" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">15</text>
+  </svg><svg class="pb-mark pb-bottom" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">16</text>
+  </svg><svg class="pb-mark" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">17</text>
+  </svg><svg class="pb-mark pb-top pb-bottom" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+    <circle cx="27" cy="27" r="18.7"/>
+    <text x="27" y="33.5" text-anchor="middle">18</text>
+  </svg><svg class="pb-mark pb-bottom" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">19</text>
+  </svg><svg class="pb-mark pb-top" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">20</text>
+  </svg><svg class="pb-mark pb-bottom" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">21</text>
+  </svg><svg class="pb-mark" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">22</text>
+  </svg><svg class="pb-mark pb-bottom" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">23</text>
+  </svg><svg class="pb-mark pb-top pb-bottom" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+    <circle cx="27" cy="27" r="18.7"/>
+    <text x="27" y="33.5" text-anchor="middle">24</text>
+  </svg><svg class="pb-mark pb-bottom" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">25</text>
+  </svg><svg class="pb-mark pb-top pb-bottom" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+    <circle cx="27" cy="27" r="18.7"/>
+    <text x="27" y="33.5" text-anchor="middle">26</text>
+  </svg><svg class="pb-mark" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">27</text>
+  </svg><svg class="pb-mark pb-bottom" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">28</text>
+  </svg><svg class="pb-mark pb-bottom" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">29</text>
+  </svg><svg class="pb-mark pb-top pb-bottom" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+    <circle cx="27" cy="27" r="18.7"/>
+    <text x="27" y="33.5" text-anchor="middle">30</text>
+  </svg><svg class="pb-mark pb-bottom" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">31</text>
+  </svg><svg class="pb-mark pb-top" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">32</text>
+  </svg><svg class="pb-mark pb-bottom" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">33</text>
+  </svg><svg class="pb-mark" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">34</text>
+  </svg><svg class="pb-mark pb-bottom" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">35</text>
+  </svg><svg class="pb-mark pb-top pb-bottom" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+    <circle cx="27" cy="27" r="18.7"/>
+    <text x="27" y="33.5" text-anchor="middle">36</text>
+  </svg><svg class="pb-mark" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">37</text>
+  </svg><svg class="pb-mark pb-top pb-bottom" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+    <circle cx="27" cy="27" r="18.7"/>
+    <text x="27" y="33.5" text-anchor="middle">38</text>
+  </svg><svg class="pb-mark pb-bottom" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">39</text>
+  </svg><svg class="pb-mark pb-bottom" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">40</text>
+  </svg><svg class="pb-mark" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">41</text>
+  </svg><svg class="pb-mark pb-top" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">42</text>
+  </svg><svg class="pb-mark pb-bottom" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">43</text>
+  </svg><svg class="pb-mark pb-top pb-bottom" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+    <circle cx="27" cy="27" r="18.7"/>
+    <text x="27" y="33.5" text-anchor="middle">44</text>
+  </svg><svg class="pb-mark pb-bottom" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">45</text>
+  </svg><svg class="pb-mark pb-bottom" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">46</text>
+  </svg><svg class="pb-mark" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">47</text>
+  </svg><svg class="pb-mark pb-top" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">48</text>
+  </svg><svg class="pb-mark pb-bottom" aria-hidden="true" viewBox="0 0 54 54">
+    <path d="M3 24a24.19 24.19 0 0 1 48 0"/>
+    <path d="M3 30a24.19 24.19 0 0 0 48 0"/>
+
+    <text x="27" y="33.5" text-anchor="middle">49</text>
+  </svg></div>
+    <figcaption>With 7 as the largest prime, positions <i>k</i> run from 0 through 49. A dark arc means neither prime in its band divides the sum. For example, 8 survives because neither 2 nor 3 divides 13 and neither 5 nor 7 divides 16. This is one choice of shifts. Part I averages over independent shifts.</figcaption>
+  </figure></section>
   <section class="text-block"><h2>Scope and review</h2>
     <p>This paper investigates the limits of independently shifted prime bands in the Granville–Lumley primorial sieve problem (Optimization Constants 108a). Building on constructions by Hojka, Du, Coleman and Pinho, we establish a computer-assisted lower bound for the Granville–Lumley constant c₊ &gt; 1.08199675454842925599225250460243128899. We prove uniqueness of the optimal two-band and three-band configurations, establish strict improvement through additional bands, and bound the supremum over arbitrary finite families of disjoint interval bands. An explicit four-band construction lies within 1.5 × 10⁻⁹⁹ of the supremum of the specified averaging method. The result extends to independently chosen shift exponents of at least two. The principal contribution is a quantitative characterization of the limits of this construction. The general optimization problem remains open.</p><p>This research was developed with substantial AI assistance.</p><p>The manuscript is a preprint and has not undergone independent peer review.</p>
   </section>

@@ -14,7 +14,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"Erdős #647: Small Values and the Typical Scale","description":"The report proposes a sparsity bound for exceptional integers and a logarithmic correction to the typical scale of a divisor-function obstruction in Erdős problem 647.","author":{"@type":"Person","name":"Kenny Choi","sameAs":["https://orcid.org/0009-0005-0184-8323","https://github.com/debussie","https://x.com/kennyhchoi"]},"datePublished":"2026-11-29","identifier":"https://doi.org/10.5281/zenodo.24650835","sameAs":"https://doi.org/10.5281/zenodo.24650835","keywords":["Erdős problem 647","Analytic number theory","Divisor function","Sieve methods","Large deviations","Exceptional sets","AI-assisted mathematics","Reproducible research"],"creativeWorkStatus":"Report","version":"1.0.2"}</script>
 <link rel="stylesheet" href="../assets/site.css">
 <script defer src="../assets/site.js"></script>
-<script defer src="../assets/divisors.js"></script>
+
 </head>
 <body class="paper">
 <a class="skip" href="#main">Skip to content</a>
@@ -28,9 +28,35 @@
   <div class="author"><a href="https://orcid.org/0009-0005-0184-8323" class="" target="_blank" rel="noopener noreferrer">Kenny Choi <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10.6" fill="currentColor" stroke="none"/><g stroke="var(--bg)" stroke-width="1.55"><path d="M7.2 9v8 M10.8 7.9h2.5a4.3 4.3 0 0 1 0 8.6h-2.5z"/><circle cx="7.2" cy="6.5" r=".32"/></g></svg></a><span>Independent researcher</span></div>
   <div class="paper-links"><a href="https://doi.org/10.5281/zenodo.24650835" class="primary" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h8l5 5v15H5V2zM14 2v6h5M8 13h8M8 17h5"/></svg>View files</a>
    <a href="https://github.com/debussie/erdos647-small-values" class="" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 1.4a10.8 10.8 0 0 0-3.4 21c.54.11.74-.22.74-.51v-2c-3.03.65-3.67-1.28-3.67-1.28-.48-1.24-1.2-1.57-1.2-1.57-.99-.68.07-.66.07-.66 1.1.09 1.67 1.12 1.67 1.12.97 1.66 2.55 1.18 3.17.9.1-.71.38-1.18.7-1.45-2.42-.27-4.95-1.2-4.95-5.36 0-1.18.42-2.15 1.12-2.92-.12-.27-.49-1.38.1-2.88 0 0 .91-.29 2.98 1.12a10.5 10.5 0 0 1 5.42 0c2.07-1.41 2.98-1.12 2.98-1.12.59 1.5.22 2.61.11 2.88.69.77 1.11 1.74 1.11 2.92 0 4.17-2.54 5.08-4.96 5.36.39.34.74 1 .74 2.02v2.92c0 .29.2.62.75.51A10.8 10.8 0 0 0 12 1.4z"/></svg>View code</a><a href="#cite"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-7a5 5 0 0 1 5-5M3 12h6v6H3 M14 18v-7a5 5 0 0 1 5-5M14 12h6v6h-6"/></svg>Cite</a>
-   <a href="#figure" class="figure-link">Interactive figure</a></div>
+   <a href="#figure" class="figure-link">View figure</a></div>
   <section class="finding"><h2>Summary</h2><p>The report proposes a sparsity bound for exceptional integers and a logarithmic correction to the typical scale of a divisor-function obstruction in Erdős problem 647.</p><p>The report distinguishes rare small values from the typical scale of the obstruction. The existence question in Erdős problem 647 remains open.</p></section>
-  <section id="figure"><h2>Compute the obstruction</h2><div id="interactive" data-slug="erdos647-small-values"><noscript>Enable JavaScript for the interactive example. The full paper and code are linked above.</noscript></div></section>
+  <section id="figure" aria-labelledby="fig-title"><h2 id="fig-title">Why the obstruction jumps at 25</h2><figure class="plate divisors">
+    <div class="dv-key"><span>Obstruction <i>F</i>(<i>n</i>)</span><span>Threshold 2</span></div>
+    <svg class="dv-plot" role="img" width="100%" height="254" aria-labelledby="dv-small-title dv-small-desc">
+      <title id="dv-small-title">The obstruction from 24 through 36</title>
+      <desc id="dv-small-desc">In order from n = 24 through 36, the values of F are 2, 7, 6, 5, 4, 5, 4, 7, 6, 5, 4, 3, 3. Only 24 meets the threshold in this range.</desc>
+      <g class="dv-rule">
+    <line x1="9%" x2="98%" y1="201" y2="201"/>
+    <text x="9%" dx="-5" y="206" text-anchor="end">0</text>
+  </g><g class="dv-limit">
+    <line x1="9%" x2="98%" y1="157" y2="157"/>
+    <text x="9%" dx="-5" y="162" text-anchor="end">2</text>
+  </g><g class="dv-rule">
+    <line x1="9%" x2="98%" y1="113" y2="113"/>
+    <text x="9%" dx="-5" y="118" text-anchor="end">4</text>
+  </g><g class="dv-rule">
+    <line x1="9%" x2="98%" y1="69" y2="69"/>
+    <text x="9%" dx="-5" y="74" text-anchor="end">6</text>
+  </g>
+      <svg width="100%" height="254" viewBox="0 0 1000 254" preserveAspectRatio="none"><path class="dv-trace" vector-effect="non-scaling-stroke" d="M110 157 L180 47 L250 69 L320 91 L390 113 L460 91 L530 113 L600 47 L670 69 L740 91 L810 113 L880 135 L950 135" fill="none"/></svg>
+      <g text-anchor="middle">
+        <circle class="dv-point" cx="11%" cy="157" r="4.5"/><text class="dv-integer" x="11%" y="224">24</text><circle class="dv-point" cx="18%" cy="47" r="4.5"/><text class="dv-integer" x="18%" y="224">25</text><circle class="dv-point" cx="25%" cy="69" r="4.5"/><text class="dv-integer" x="25%" y="224">26</text><circle class="dv-point" cx="32%" cy="91" r="4.5"/><text class="dv-integer" x="32%" y="224">27</text><circle class="dv-point" cx="39%" cy="113" r="4.5"/><text class="dv-integer" x="39%" y="224">28</text><circle class="dv-point" cx="46%" cy="91" r="4.5"/><text class="dv-integer" x="46%" y="224">29</text><circle class="dv-point" cx="53%" cy="113" r="4.5"/><text class="dv-integer" x="53%" y="224">30</text><circle class="dv-point" cx="60%" cy="47" r="4.5"/><text class="dv-integer" x="60%" y="224">31</text><circle class="dv-point" cx="67%" cy="69" r="4.5"/><text class="dv-integer" x="67%" y="224">32</text><circle class="dv-point" cx="74%" cy="91" r="4.5"/><text class="dv-integer" x="74%" y="224">33</text><circle class="dv-point" cx="81%" cy="113" r="4.5"/><text class="dv-integer" x="81%" y="224">34</text><circle class="dv-point" cx="88%" cy="135" r="4.5"/><text class="dv-integer" x="88%" y="224">35</text><circle class="dv-point" cx="95%" cy="135" r="4.5"/><text class="dv-integer" x="95%" y="224">36</text>
+        <text x="53%" y="249">Integer <tspan font-style="italic">n</tspan></text>
+      </g>
+      <text class="dv-equation" x="18%" y="28" dx="-4">τ(24) − 1 = 7</text>
+    </svg>
+    <figcaption>Let τ count positive divisors. <i>F</i>(<i>n</i>) is the largest value of τ(<i>n</i> − <i>k</i>) − <i>k</i> over integers 1 ≤ <i>k</i> &lt; <i>n</i>. From 24 to 25, each old term drops by one. The eight divisors of 24 give a new term that raises the maximum from 2 to 7. Does it ever return to 2 or less?</figcaption>
+  </figure></section>
   <section class="text-block"><h2>Scope and review</h2>
     <p>An AI-assisted mathematical investigation of the divisor-function obstruction associated with Erdős problem #647. The proposed proofs give a square-root exponential sparsity bound for integers satisfying the small-value condition and a second-order characterization of the typical scale. The latter identifies a logarithmic correction to the classical first-order exponent of approximately 2.988206. Additional results address quantitative lower-tail estimates and polynomial divisor envelopes.</p><p>The research was directed by Kenny Choi in collaboration with OpenAI's ChatGPT and Anthropic's Claude. The proposed mathematical results have undergone internal AI-assisted review but have not been externally peer-reviewed or formally verified. No claim is made that Erdős problem #647 has been resolved or that publication priority has been established.</p>
   </section>
