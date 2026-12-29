@@ -86,14 +86,15 @@ nav a[aria-current=page]{color:var(--teal);text-decoration:underline;text-underl
 #about h2{margin:11px 0 20px}
 #about a{color:var(--teal);font-size:15px}
 #about p{line-height:1.66;margin-bottom:16px;font-size:17px;color:#344f5c}
-.ai-tools{container-type:inline-size;border-top:1px solid var(--rule);margin-top:26px;padding:20px 0 10px;color:var(--muted)}
+.ai-tools{border-top:1px solid var(--rule);margin-top:26px;padding:20px 0 10px;color:var(--muted)}
 .ai-tools h3{font:600 12px/1.5 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
-.ai-tools ul{display:flex;align-items:center;justify-content:space-between;max-width:580px;list-style:none;padding:0;margin:16px 0 0;overflow-x:auto}
-.ai-tools li{display:flex;align-items:center;gap:7px;font-size:15px;font-weight:500;white-space:nowrap}
-.ai-tools .icon{width:18px;height:18px}
-@container (max-width:520px){
- .ai-tools li{flex-direction:column;gap:6px;font-size:clamp(12px,3.8cqw,14px)}
-}
+.ai-tools ul{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));list-style:none;padding:0;max-width:350px;margin:6px -15px 0}
+#about .ai-tools a{display:flex;justify-content:center;position:relative;height:44px;color:var(--muted);outline-offset:-3px}
+.ai-tools .icon{width:20px;height:20px}
+#about .ai-tools a:is(:hover,:focus-visible){color:var(--teal);text-decoration:none}
+.ai-tools a:is(:hover,:focus-visible)::after{content:attr(aria-label);position:absolute;top:calc(100% - 8px);left:50%;transform:translateX(-50%);font:500 12px/1.4 var(--sans)}
+.ai-tools li:first-child a::after{left:8px;transform:none}
+.ai-tools li:last-child a::after{left:auto;right:8px;transform:none}
 footer{padding:28px 0 40px;margin-top:36px;gap:22px;flex-wrap:wrap}
 footer .wordmark{font-size:20px}
 footer .wordmark svg{width:37px}
