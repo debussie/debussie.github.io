@@ -225,12 +225,18 @@ dialog h2{padding-right:20px}
  header .wordmark svg{display:none}
  nav{gap:14px}
 }
+@media(max-width:389px){
+ .fields{column-gap:12px}
+}
+@media(max-width:359px){
+ .fields{display:grid;grid-template-columns:auto auto;justify-content:start;justify-items:start;column-gap:18px}
+}
 @media(max-width:369px){
  nav{gap:12px;font-size:13px}
  .wordmark{font-size:18px}
  .bio .links{gap:13px}
  .bio .links a:last-child{padding-left:12px}
- .fields{gap:4px 13px}
+ .fields{row-gap:4px}
  .paper-links{gap:15px}
  .author{gap:9px;font-size:13px}
  .tools{gap:9px}
