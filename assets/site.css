@@ -251,3 +251,24 @@ dialog h2{padding-right:20px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 @media print{.tools,.fields,nav,.copybar,.links,.export,footer,.back,.skip,.actions,.related,.paper-links{display:none!important}.entry,.finding,.demo{break-inside:avoid}body{background:white}.wrap{width:100%}}
+
+/* SAIR coverage, in claims out of 100. */
+.cover-label,.cover-ticks{display:flex;justify-content:space-between;align-items:baseline}
+.cover-label{font-weight:500;margin-top:19px}
+.cover-label output{font:normal 23px/1.4 var(--serif)}
+.cover-demo #cover-budget{height:26px;margin:0;display:block;cursor:pointer}
+.cover-ticks{font-size:13px;color:var(--muted);padding:0 4px}
+.cover-rows{display:grid;gap:14px;margin-top:24px;font-variant-numeric:tabular-nums}
+.cover-row{display:grid;grid-template-columns:5.3em 1fr 2em;align-items:center;gap:12px}
+.cover-row b{text-align:right;font-weight:600}
+.cover-track{display:block;position:relative;background:#e4edec;border-radius:2px;overflow:hidden}
+.cover-track i{display:block;height:17px;background:#23536a}
+.cover-row:nth-child(3) i{background:var(--teal)}
+.cover-track:after{content:"";position:absolute;inset:0;background:linear-gradient(to right,transparent calc(100% - 1px),#fff 0) 0 0/10% 100%}
+.cover-demo .result{border-top:1px solid var(--rule);padding-top:15px;min-height:4.1em}
+@media(max-width:520px){
+ .cover-demo{font-size:15px}
+ .cover-row{gap:6px;grid-template-columns:4.9em 1fr 1.85em}
+ .cover-rows{gap:10px;margin-top:18px}
+ .cover-demo .result{min-height:5.8em}
+}
