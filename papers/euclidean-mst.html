@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta name="description" content="For independent uniform points in the unit cube, a computer-assisted argument places the limiting normalized mean length of a Euclidean minimum spanning tree above 0.6432684415.">
+<meta name="description" content="How long is the shortest tree connecting random points in a cube? A computer-assisted proof puts the three-dimensional growth constant above 0.6432684415.">
 <meta name="author" content="Kenny Choi">
 <title>Lens volumes and shell averages for random Euclidean minimum spanning trees · Kenny Choi</title>
 <meta name="citation_title" content="Lens volumes and shell averages for random Euclidean minimum spanning trees">
@@ -11,7 +11,7 @@
 <meta name="citation_publication_date" content="2026/12/28">
 <meta name="citation_doi" content="10.5281/zenodo.25720198">
 <meta name="citation_pdf_url" content="https://zenodo.org/records/25720198/files/Euclidean_MST_v1.1.pdf">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"Lens volumes and shell averages for random Euclidean minimum spanning trees","description":"For independent uniform points in the unit cube, a computer-assisted argument places the limiting normalized mean length of a Euclidean minimum spanning tree above 0.6432684415.","author":{"@type":"Person","name":"Kenny Choi","sameAs":["https://orcid.org/0009-0005-0184-8323","https://github.com/debussie","https://x.com/kennyhchoi"]},"datePublished":"2026-12-28","identifier":"https://doi.org/10.5281/zenodo.25720198","sameAs":"https://doi.org/10.5281/zenodo.25720198","keywords":["Euclidean minimum spanning tree","Geometric probability","Random geometric graphs","Poisson point process","Stochastic geometry","Computer-assisted bounds"],"creativeWorkStatus":"Preprint","version":"v1.1","encoding":{"@type":"MediaObject","contentUrl":"https://zenodo.org/records/25720198/files/Euclidean_MST_v1.1.pdf","encodingFormat":"application/pdf"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"Lens volumes and shell averages for random Euclidean minimum spanning trees","description":"How long is the shortest tree connecting random points in a cube? A computer-assisted proof puts the three-dimensional growth constant above 0.6432684415.","author":{"@type":"Person","name":"Kenny Choi","sameAs":["https://orcid.org/0009-0005-0184-8323","https://github.com/debussie","https://x.com/kennyhchoi"]},"datePublished":"2026-12-28","identifier":"https://doi.org/10.5281/zenodo.25720198","sameAs":"https://doi.org/10.5281/zenodo.25720198","keywords":["Euclidean minimum spanning tree","Geometric probability","Random geometric graphs","Poisson point process","Stochastic geometry","Computer-assisted bounds"],"creativeWorkStatus":"Preprint","version":"v1.1","encoding":{"@type":"MediaObject","contentUrl":"https://zenodo.org/records/25720198/files/Euclidean_MST_v1.1.pdf","encodingFormat":"application/pdf"}}</script>
 <link rel="stylesheet" href="../assets/site.css">
 <script defer src="../assets/site.js"></script>
 <script defer src="../assets/tree.js"></script>
@@ -29,8 +29,8 @@
   <div class="paper-links"><a href="https://zenodo.org/records/25720198/files/Euclidean_MST_v1.1.pdf" class="primary" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h8l5 5v15H5V2zM14 2v6h5M8 13h8M8 17h5"/></svg>Read PDF</a>
    <a href="https://github.com/debussie/euclidean-mst" class="" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 1.4a10.8 10.8 0 0 0-3.4 21c.54.11.74-.22.74-.51v-2c-3.03.65-3.67-1.28-3.67-1.28-.48-1.24-1.2-1.57-1.2-1.57-.99-.68.07-.66.07-.66 1.1.09 1.67 1.12 1.67 1.12.97 1.66 2.55 1.18 3.17.9.1-.71.38-1.18.7-1.45-2.42-.27-4.95-1.2-4.95-5.36 0-1.18.42-2.15 1.12-2.92-.12-.27-.49-1.38.1-2.88 0 0 .91-.29 2.98 1.12a10.5 10.5 0 0 1 5.42 0c2.07-1.41 2.98-1.12 2.98-1.12.59 1.5.22 2.61.11 2.88.69.77 1.11 1.74 1.11 2.92 0 4.17-2.54 5.08-4.96 5.36.39.34.74 1 .74 2.02v2.92c0 .29.2.62.75.51A10.8 10.8 0 0 0 12 1.4z"/></svg>View code</a><a href="#cite"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-7a5 5 0 0 1 5-5M3 12h6v6H3 M14 18v-7a5 5 0 0 1 5-5M14 12h6v6h-6"/></svg>Cite</a>
    <a href="#figure" class="figure-link">Interactive figure</a></div>
-  <section class="finding"><h2>Summary</h2><p>For independent uniform points in the unit cube, a computer-assisted argument places the limiting normalized mean length of a Euclidean minimum spanning tree above 0.6432684415.</p><p>The figure lets you compare trees on different samples. The limiting result uses geometric exclusions and component counts beyond this illustration.</p></section>
-  <section id="figure" aria-labelledby="fig-title"><h2 id="fig-title">Connect points in a cube</h2><div id="interactive" data-slug="euclidean-mst"><figure class="demo" style="padding:0;overflow:hidden">
+  <section class="finding"><h2>Summary</h2><p>How long is the shortest tree connecting random points in a cube? A computer-assisted proof puts the three-dimensional growth constant above 0.6432684415.</p><p>Sample n points independently and uniformly in the unit cube. Divide the expected total length of the shortest spanning tree by n raised to the power ⅔. The bound applies to the limit as n grows.</p></section>
+  <section id="figure" aria-labelledby="fig-title"><h2 id="fig-title">The shortest tree through the points</h2><div id="interactive" data-slug="euclidean-mst"><figure class="demo" style="padding:0;overflow:hidden">
 <div style="background:radial-gradient(ellipse,#102c49,#080f1c 80%);color:#e7faff;padding:14px 4% 21px">
 <div id="tree" style="max-width:530px;margin:auto;touch-action:pan-y;user-select:none;outline-offset:0"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 614 539" role="img" aria-label="An illustrative Euclidean minimum spanning tree connecting 128 points in the unit cube."><defs>
     <radialGradient id="halo"><stop stop-color="#4ceeff" stop-opacity=".58"/><stop offset="1" stop-color="#17aefa" stop-opacity="0"/></radialGradient>
@@ -43,9 +43,12 @@
 <label for="points">Sample size</label>
 <select id="points"><option>32</option><option>64</option><option selected>128</option><option>256</option></select>
 <button id="resample">Resample</button><button id="rotate">Rotate</button></div>
-<figcaption><span class="js-hint" hidden>Drag to rotate the cube, or use the left and right arrow keys. </span>Each sample uses Prim’s algorithm to connect points in the unit cube. The length is the sum of the three-dimensional edge lengths in units of the cube’s side. A finite sample illustrates the construction and cannot establish the limiting bound.</figcaption></div></figure></div></section>
-  <section class="text-block"><h2>Scope and review</h2>
-    <p>For independent uniform points in the three-dimensional unit cube, this preprint gives a computer-assisted argument that the limiting mean Euclidean minimum spanning tree length, after division by the sample size to the power two thirds, exceeds 0.6432684415. The argument rules out candidate edges using paths of two to four shorter edges and counts finite components through size 18 at larger radii. A shell calculation also bounds one planar component integral. Comparisons for the full planar constant depend on external estimates.</p><p>AI assisted with the mathematics, code, checks and writing.</p><p>The work has not undergone independent peer review.</p><p>This revision clarifies the proofs and adds checks of the shell and three-ball calculations. It retains the earlier numerical thresholds. The checks share some mathematical assumptions with the original calculation.</p>
+<figcaption><span class="js-hint" hidden>Drag to rotate the cube, or use the left and right arrow keys. </span>Prim’s algorithm builds the tree one edge at a time. The display gives the total length in units of the cube’s side. The limiting bound concerns the mean over random samples as the number of points grows.</figcaption></div></figure></div></section>
+  <section class="text-block"><h2>Method and scope</h2>
+    <p>An edge cannot belong to a shortest tree if a path of shorter edges joins its endpoints. The proof checks paths of two to four edges. At larger radii it counts components of up to 18 points. A separate shell calculation bounds one planar integral. Comparisons for the full planar constant rely on external estimates.</p>
+  </section>
+  <section class="text-block"><h2>Contributions and review</h2>
+    <p>AI assisted with the mathematics, code, checks and writing. Version 1.1 clarifies the proofs and adds checks of the shell and three-ball calculations. These checks share some assumptions with the original calculation. The numerical thresholds are unchanged. The preprint has not undergone independent peer review.</p>
   </section>
   <section class="text-block record"><h2>Archive and code</h2>
     <dl>
@@ -65,7 +68,7 @@
   doi = {10.5281/zenodo.25720198},
   url = {https://doi.org/10.5281/zenodo.25720198}
 }</pre></details>
-   <div class="copybar"><button hidden class="primary copy"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8h12v13H8zM4 16V3h11"/></svg>Copy BibTeX</button><a href="../citations/euclidean-mst.bib" download>Save .bib</a><span role="status"></span></div>
+   <div class="copybar"><button hidden class="primary copy"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8h12v13H8zM4 16V3h11"/></svg>Copy BibTeX</button><a href="../citations/euclidean-mst.bib" download>Download .bib</a><span role="status"></span></div>
   </section>
   
   <a class="back" href="../index.html#publications">All publications</a>

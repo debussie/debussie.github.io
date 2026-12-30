@@ -74,7 +74,7 @@ if(typeof document==='undefined'){
 <label for="points">Sample size</label>
 <select id="points"><option>32</option><option>64</option><option selected>128</option><option>256</option></select>
 <button id="resample">Resample</button><button id="rotate">Rotate</button></div>
-<figcaption><span class="js-hint" hidden>Drag to rotate the cube, or use the left and right arrow keys. </span>Each sample uses Prim’s algorithm to connect points in the unit cube. The length is the sum of the three-dimensional edge lengths in units of the cube’s side. A finite sample illustrates the construction and cannot establish the limiting bound.</figcaption></div></figure>`;
+<figcaption><span class="js-hint" hidden>Drag to rotate the cube, or use the left and right arrow keys. </span>Prim’s algorithm builds the tree one edge at a time. The display gives the total length in units of the cube’s side. The limiting bound concerns the mean over random samples as the number of points grows.</figcaption></div></figure>`;
  };
  return;
 }
