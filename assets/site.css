@@ -631,6 +631,39 @@ dialog h2{padding-right:20px}
   #interactive .mx-side {display:block}
 }
 
+.mp-plate{container-type:inline-size;break-inside:avoid}
+.mp-plate>p{font:400 16px/1.52 var(--sans);color:var(--muted);max-width:88ch;text-wrap:pretty}
+.mp-drawing{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);align-items:center;gap:7%;max-width:766px;margin:24px auto 0}
+.mp-network{display:block;width:100%;height:auto;max-width:368px;margin-inline:auto;text-anchor:middle}
+.mp-edge path{stroke-linecap:round;fill:none}
+.mp-edge text{paint-order:stroke fill;stroke:var(--bg);stroke-linejoin:round;stroke-width:13px}
+.mp-paired path{stroke:#00776e;stroke-width:3.8}
+.mp-paired text{font:600 24px var(--sans);fill:var(--teal)}
+.mp-cross path{stroke:#8ca4ab;stroke-width:1.6;stroke-dasharray:4 6}
+.mp-cross text{font:500 17px var(--sans);fill:var(--muted)}
+.mp-game circle{fill:var(--fg)}
+.mp-game text{font:400 24px var(--serif);fill:white}
+.mp-drawing dt{display:flex;align-items:center;gap:12px;font:400 23px/1.18 var(--serif);letter-spacing:-.02em}
+.mp-drawing dt:before{content:'';width:32px;border-top:3px solid #00776e}
+.mp-drawing dt:nth-of-type(2):before{border-top:2px dashed #8ca4ab}
+.mp-drawing dd{font:400 16px/1.48 var(--sans);color:var(--muted);margin:5px 0 0;text-wrap:pretty}
+.mp-drawing dd+dt{margin-top:19px}
+.mp-plate figcaption{max-width:766px;margin:21px auto 0;text-align:center;border-top:1px solid var(--rule);padding-top:15px;text-wrap:balance}
+.mp-product{font:400 clamp(25px,5cqi,30px)/1.2 var(--serif);letter-spacing:-.02em;color:var(--muted);margin-bottom:4px;display:flex;align-items:baseline;justify-content:center;gap:.38em}
+.mp-product span{color:var(--teal)}
+.mp-product strong{font-weight:400;color:var(--fg);font-size:1.28em}
+@container(max-width:630px){
+ .mp-drawing{display:block;margin-top:16px}
+ .mp-network{max-width:320px}
+ .mp-drawing dl{margin:15px auto 0;max-width:440px}
+ .mp-drawing dt{font-size:21px;gap:9px}
+ .mp-drawing dt:before{width:25px}
+ .mp-plate>p,.mp-drawing dd{font-size:15px}
+ .mp-drawing dd+dt{margin-top:12px}
+ .mp-plate figcaption{margin-top:16px;padding-top:11px}
+}
+@media print{.mp-network{max-width:300px}.mp-drawing{margin-top:12px}}
+
 .ap-example{container-type:inline-size;break-inside:avoid}
 .ap-intro{font-size:16px;line-height:1.5;color:var(--muted)}
 .ap-example table{width:100%;max-width:640px;margin:24px auto 0;table-layout:fixed;border-collapse:collapse;text-align:center}
