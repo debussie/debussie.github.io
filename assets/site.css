@@ -631,6 +631,31 @@ dialog h2{padding-right:20px}
   #interactive .mx-side {display:block}
 }
 
+.ap-example{container-type:inline-size;break-inside:avoid}
+.ap-intro{font-size:16px;line-height:1.5;color:var(--muted)}
+.ap-example table{width:100%;max-width:640px;margin:24px auto 0;table-layout:fixed;border-collapse:collapse;text-align:center}
+.ap-example th,.ap-example td{padding:0}
+.ap-example thead th{font:400 24px/1.15 var(--serif);letter-spacing:-.025em;text-wrap:balance}
+.ap-example thead tr :nth-child(2){width:24%}
+.ap-example .ap-boards svg{width:88%;height:auto;max-width:194px;margin:15px auto 19px}
+.ap-example tbody{border-top:1px solid var(--rule)}
+.ap-example tbody td{font:400 18px/1.45 var(--mono);letter-spacing:-.035em}
+.ap-example tbody th{font:500 15px/1.4 var(--sans);color:var(--muted)}
+.ap-example .ap-short>*{padding-top:11px}
+.ap-example .ap-diag>*{color:#914a1e;padding:3px 0 11px}
+.ap-example .ap-sum>*{border-top:1px solid var(--rule);padding-top:10px;font-weight:600}
+.ap-example .ap-sum td:first-child{color:var(--teal)}
+.ap-example .ap-sum th{color:var(--fg)}
+@container(max-width:560px){
+ .ap-intro{font-size:15px}
+ .ap-example table{margin-top:19px}
+ .ap-example thead tr :nth-child(2){width:27%}
+ .ap-example thead th{font-size:clamp(16px,5.2cqi,22px)}
+ .ap-example .ap-boards svg{width:98%;margin:10px auto 14px}
+ .ap-example tbody td{font-size:clamp(14px,4.55cqi,17px)}
+ .ap-example tbody th{font-size:clamp(12px,4cqi,14px)}
+}
+
 .sg{container-type:inline-size}
 .sg-panel{display:grid;grid-template-columns:53% 1fr;gap:3%;align-items:center;border-block:1px solid var(--rule);padding:10px 0}
 .sg-panel svg{width:100%;height:auto}
