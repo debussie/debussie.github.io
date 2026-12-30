@@ -3,12 +3,53 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta name="description" content="How Kenny Choi works with AI models to develop and check mathematical arguments.">
+<meta name="description" content="How Kenny Choi uses AI in mathematical research, checks proofs in Lean 4 and tests computational results.">
 <meta name="author" content="Kenny Choi">
 <title>About · Kenny Choi</title>
 
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"AboutPage","name":"About · Kenny Choi","description":"How Kenny Choi works with AI models to develop and check mathematical arguments.","mainEntity":{"@type":"Person","name":"Kenny Choi","sameAs":["https://orcid.org/0009-0005-0184-8323","https://github.com/debussie","https://x.com/kennyhchoi"]}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"AboutPage","name":"About · Kenny Choi","description":"How Kenny Choi uses AI in mathematical research, checks proofs in Lean 4 and tests computational results.","mainEntity":{"@type":"Person","name":"Kenny Choi","sameAs":["https://orcid.org/0009-0005-0184-8323","https://github.com/debussie","https://x.com/kennyhchoi"]}}</script>
 <link rel="stylesheet" href="assets/site.css">
+<style>
+/* Computation and verification */
+#computation{border-top:1px solid var(--rule);padding:46px 0 32px;scroll-margin-top:16px}
+.methods-intro{margin-bottom:12px}
+.methods-intro h2{font-size:clamp(32px,3vw,41px);letter-spacing:-.036em}
+.methods-intro p{max-width:73ch;margin-top:12px;font-size:clamp(16px,1.25vw,17.5px);line-height:1.58;color:var(--copy);text-wrap:pretty}
+.method{align-items:center}
+.method figure{position:relative;width:min(88%,310px);justify-self:center;margin:18px 0}
+.method svg{width:100%;height:auto;fill:currentColor;overflow:visible}
+.method svg :is(path,circle,rect){vector-effect:non-scaling-stroke}
+.method-teal{color:var(--teal);fill:currentColor}
+.method-green{color:var(--c);fill:currentColor}
+.method-wire{fill:none;stroke:currentColor;stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round}
+.method-strong{stroke-width:1.65}
+.method-light{color:var(--rule);stroke-dasharray:2.3 3.7}
+.method-open{fill:var(--bg);stroke:currentColor;stroke-width:1.25}
+.method-platforms{display:flex;flex-direction:column;position:absolute;inset:-5px 0;justify-content:space-between;align-items:center;font:500 13px/1.1 var(--sans)}
+.method-platforms span:last-child{color:var(--teal)}
+.method-copy{align-self:stretch;display:flex;flex-direction:column;justify-content:center;padding:20px 0}
+.method+.method .method-copy{border-top:1px solid var(--rule)}
+.method h3{font:400 clamp(24px,2.1vw,30px)/1.16 var(--serif);letter-spacing:-.026em;text-wrap:balance}
+.method p{font-size:clamp(15.5px,1.24vw,16.5px);margin-top:7px}
+@media(max-width:760px){
+ #computation{padding:32px 0 18px}
+ .methods-intro h2{font-size:clamp(29px,7vw,38px)}
+ .methods-intro{margin-bottom:6px}
+ .method h3{font-size:22px}
+ .method figure{width:100%}
+ .method-platforms{font-size:12px;inset:-7px 0}
+}
+@media(max-width:620px){
+ .method{grid-template-columns:minmax(0,1fr) 35%;gap:9px 4%;padding:20px 0}
+ .method+.method{border-top:1px solid var(--rule)}
+ .method-copy{display:contents}
+ .method figure{grid-column:2;grid-row:1;margin:0}
+ .method h3{grid-column:1;grid-row:1;font-size:clamp(20px,5.7vw,23px)}
+ .method p{grid-column:1/-1;grid-row:2;margin:0;font-size:15px}
+ .method-platforms{display:none}
+ .method svg :is(path,circle,rect){vector-effect:none}
+}
+</style>
 
 
 </head>
@@ -22,14 +63,14 @@
   <div><h1 id="how">How I work</h1>
    <p>I choose the questions, direct the research and decide what to publish.</p></div>
   <div class="about-copy">
-   <p>My work is in mathematics and quantum information. AI models play a substantial role in developing proofs, writing and running code, checking results and drafting papers.</p>
-   <p>I publish the code and data so you can check the calculations yourself.</p>
+   <p>I work in mathematics and quantum information. I use AI extensively to develop proofs, write and run code, check results and draft papers.</p>
+   <p>I share code and data so readers can reproduce the calculations.</p>
   </div>
  </section>
  <section id="workflow" aria-labelledby="process">
   <div class="process-intro about-pair">
    <div class="process-copy"><h2 id="process">From problem to paper</h2>
-    <p>On some projects I use three models. Model A is the primary model. It keeps the research record, coordinates the tests and drafts the paper.</p></div>
+    <p>On some projects, I use three models. Model A, the primary model, keeps the research record, coordinates tests and drafts the paper.</p></div>
    <ul class="model-key" aria-label="Model roles" role="list">
   <li><span class="mark b"></span>Model B<small>Contributor</small></li>
   <li><span class="mark a"></span>Model A<small>Primary model</small></li>
@@ -47,7 +88,7 @@
   <span class="mark b" style="left:2%"></span><span class="mark c" style="left:98%"></span><span class="mark b" style="left:8%"></span><span class="mark c" style="left:92%"></span><span class="mark b" style="left:14%"></span><span class="mark c" style="left:86%"></span><span class="mark b" style="left:20%"></span><span class="mark c" style="left:80%"></span><span class="mark b" style="left:26%"></span><span class="mark c" style="left:74%"></span><span class="mark a" style="left:38%"></span><span class="mark a" style="left:62%"></span><span class="mark a" style="left:44%"></span><span class="mark a" style="left:56%"></span>
   <span class="mark a spine" style="left:50%"></span>
  </div>
-    <div class="stage"><span aria-hidden="true">01</span><div><h3>Parallel derivations</h3><p>All three models work separately on the same question. Model A records its argument before reading the others.</p></div></div>
+    <div class="stage"><span aria-hidden="true">01</span><div><h3>Parallel derivations</h3><p>The models work separately on the same problem. Model A records its argument before seeing the others’ work.</p></div></div>
    </li>
 <li class="about-pair">
     <div class="threads" aria-hidden="true" style="--edge:50%">
@@ -59,7 +100,7 @@
  </g></svg>
   <span class="hub middle">A</span>
  </div>
-    <div class="stage"><span aria-hidden="true">02</span><div><h3>Synthesis</h3><p>Model A groups equivalent arguments and identifies which tests could resolve disagreements.</p></div></div>
+    <div class="stage"><span aria-hidden="true">02</span><div><h3>Synthesis</h3><p>Model A groups equivalent arguments and proposes tests to resolve disagreements.</p></div></div>
    </li>
 <li class="about-pair">
     <div class="threads" aria-hidden="true" style="--edge:83%">
@@ -73,7 +114,7 @@
   <span class="mark a spine" style="left:50%"></span>
   <span class="hub end">A</span>
  </div>
-    <div class="stage"><span aria-hidden="true">03</span><div><h3>Counterexamples</h3><p>The models look for counterexamples in small instances and boundary cases. Model A revises or drops claims that fail.</p></div></div>
+    <div class="stage"><span aria-hidden="true">03</span><div><h3>Counterexamples</h3><p>The models look for counterexamples, starting with small or extreme cases. Model A revises or drops claims that fail.</p></div></div>
    </li>
 <li class="about-pair">
     <div class="threads" aria-hidden="true" style="--edge:71%">
@@ -84,7 +125,7 @@
   <span class="mark a spine" style="left:50%"></span>
   <span class="hub end">A</span>
  </div>
-    <div class="stage"><span aria-hidden="true">04</span><div><h3>Blind challenge</h3><p>I give B and C only the original question in fresh sessions. Model A compares both attempts with the proposed result.</p></div></div>
+    <div class="stage"><span aria-hidden="true">04</span><div><h3>Blind challenge</h3><p>In fresh sessions, I give Models B and C the original question without revealing the proposed result.</p></div></div>
    </li>
 <li class="about-pair">
     <div class="threads" aria-hidden="true" style="--edge:66%">
@@ -98,7 +139,7 @@
   <span class="mark a spine" style="left:50%"></span>
   <span class="hub end">A</span>
  </div>
-    <div class="stage"><span aria-hidden="true">05</span><div><h3>Draft review</h3><p>B and C review the same draft. Model A checks each objection against the proof, code or data.</p></div></div>
+    <div class="stage"><span aria-hidden="true">05</span><div><h3>Draft review</h3><p>Models B and C review the same draft. Model A checks each objection against the proof, code or data.</p></div></div>
    </li>
 <li class="about-pair">
     <div class="threads" aria-hidden="true" style="--edge:50%">
@@ -111,6 +152,137 @@
     <div class="stage"><span aria-hidden="true">06</span><div><h3>Publication decision</h3><p>I decide which claims the evidence supports and whether to publish, revise or stop.</p></div></div>
    </li>
   </ol>
+ </section>
+
+ <section id="computation" aria-labelledby="methods-title">
+  <div class="methods-intro">
+   <h2 id="methods-title">Computation and verification</h2>
+   <p>Two runs can agree and still miss the same case. I check for gaps in the search and test whether the verifier rejects deliberately incorrect results.</p>
+  </div>
+  <div class="method about-pair">
+   <figure>
+    <svg viewBox="0 0 256 92" role="img" aria-label="Supporting lemmas combine into a proof that the Lean kernel checks."><g class="method-wire method-teal">
+     <path d="M10 6C38 6 30 12 56 12S82 23 107 23M10 18C36 18 32 12 56 12M10 29C36 29 34 35 56 35S84 23 107 23M10 41C38 41 32 35 56 35"/>
+   </g>
+   <g class="method-wire method-green">
+     <path d="M10 51C38 51 30 57 56 57S82 69 107 69M10 63C36 63 32 57 56 57M10 74C36 74 34 80 56 80S84 69 107 69M10 86C38 86 32 80 56 80"/>
+   </g>
+   <path class="method-wire method-strong" d="M107 23C145 23 134 46 166 46H242M107 69C145 69 134 46 166 46"/>
+   <g class="method-teal">
+     <circle cx="10" cy="6" r="3"/><circle cx="10" cy="18" r="3"/><circle cx="10" cy="29" r="3"/><circle cx="10" cy="41" r="3"/>
+     <circle cx="56" cy="12" r="3.6"/><circle cx="56" cy="35" r="3.6"/>
+   </g>
+   <g class="method-green">
+     <circle cx="10" cy="51" r="3"/><circle cx="10" cy="63" r="3"/><circle cx="10" cy="74" r="3"/><circle cx="10" cy="86" r="3"/>
+     <circle cx="56" cy="57" r="3.6"/><circle cx="56" cy="80" r="3.6"/>
+   </g>
+   <circle cx="107" cy="23" r="4.5"/><circle cx="107" cy="69" r="4.5"/>
+   <circle cx="174" cy="46" r="16" class="method-open"/>
+   <circle cx="174" cy="46" r="13"/>
+   <path d="M169 39.7V52.3M169 46H181" fill="none" stroke="var(--bg)" stroke-width="1.8"/>
+   <circle cx="242" cy="46" r="9.7" class="method-open method-teal"/>
+   <path d="M237.7 46l3.1 3.1 5.7-6.3" class="method-wire method-strong method-teal"/></svg>
+
+   </figure>
+   <div class="method-copy"><h3>Formal proof</h3><p>I formalize selected results in Lean 4. Its kernel checks the proof. I check that the assumptions and conclusion match the paper.</p></div>
+  </div>
+  <div class="method about-pair">
+   <figure>
+    <svg viewBox="0 0 256 92" role="img" aria-label="Atlas saves completed tasks at checkpoints and resumes unfinished work after an interruption."><path class="method-wire method-light" d="M47 12V80M86 12V80M125 12V80M164 12V80M203 12V80"/>
+   <g class="method-wire method-teal">
+     <path d="M9 46C29 46 26 16 47 16H125M9 46C28 46 26 31 47 31H125M9 46H125M9 46C28 46 26 61 47 61H125M9 46C29 46 26 76 47 76H125"/>
+     <path class="method-wire method-green" d="M125 16H203C225 16 222 46 244 46M125 31H203C225 31 222 46 244 46M125 46H244M125 61H203C225 61 222 46 244 46M125 76H203C225 76 222 46 244 46"/>
+   </g>
+   <rect x="43.7" y="12.7" width="6.6" height="6.6" rx="1" stroke="var(--teal)" fill="var(--teal)" stroke-width="1.15"/><rect x="43.7" y="27.7" width="6.6" height="6.6" rx="1" stroke="var(--teal)" fill="var(--teal)" stroke-width="1.15"/><rect x="43.7" y="42.7" width="6.6" height="6.6" rx="1" stroke="var(--teal)" fill="var(--teal)" stroke-width="1.15"/><rect x="43.7" y="57.7" width="6.6" height="6.6" rx="1" stroke="var(--teal)" fill="var(--teal)" stroke-width="1.15"/><rect x="43.7" y="72.7" width="6.6" height="6.6" rx="1" stroke="var(--teal)" fill="var(--teal)" stroke-width="1.15"/><rect x="82.7" y="12.7" width="6.6" height="6.6" rx="1" stroke="var(--teal)" fill="var(--teal)" stroke-width="1.15"/><rect x="82.7" y="27.7" width="6.6" height="6.6" rx="1" stroke="var(--teal)" fill="var(--teal)" stroke-width="1.15"/><rect x="82.7" y="42.7" width="6.6" height="6.6" rx="1" stroke="var(--teal)" fill="var(--teal)" stroke-width="1.15"/><rect x="82.7" y="57.7" width="6.6" height="6.6" rx="1" stroke="var(--teal)" fill="var(--teal)" stroke-width="1.15"/><rect x="82.7" y="72.7" width="6.6" height="6.6" rx="1" stroke="var(--teal)" fill="var(--teal)" stroke-width="1.15"/><rect x="121.7" y="12.7" width="6.6" height="6.6" rx="1" stroke="var(--fg)" fill="var(--fg)" stroke-width="1.15"/><rect x="121.7" y="27.7" width="6.6" height="6.6" rx="1" stroke="var(--fg)" fill="var(--fg)" stroke-width="1.15"/><rect x="121.7" y="57.7" width="6.6" height="6.6" rx="1" stroke="var(--fg)" fill="var(--fg)" stroke-width="1.15"/><rect x="121.7" y="72.7" width="6.6" height="6.6" rx="1" stroke="var(--fg)" fill="var(--fg)" stroke-width="1.15"/><rect x="160.7" y="12.7" width="6.6" height="6.6" rx="1" stroke="var(--c)" fill="var(--bg)" stroke-width="1.15"/><rect x="160.7" y="27.7" width="6.6" height="6.6" rx="1" stroke="var(--c)" fill="var(--bg)" stroke-width="1.15"/><rect x="160.7" y="42.7" width="6.6" height="6.6" rx="1" stroke="var(--c)" fill="var(--bg)" stroke-width="1.15"/><rect x="160.7" y="57.7" width="6.6" height="6.6" rx="1" stroke="var(--c)" fill="var(--bg)" stroke-width="1.15"/><rect x="160.7" y="72.7" width="6.6" height="6.6" rx="1" stroke="var(--c)" fill="var(--bg)" stroke-width="1.15"/><rect x="199.7" y="12.7" width="6.6" height="6.6" rx="1" stroke="var(--c)" fill="var(--bg)" stroke-width="1.15"/><rect x="199.7" y="27.7" width="6.6" height="6.6" rx="1" stroke="var(--c)" fill="var(--bg)" stroke-width="1.15"/><rect x="199.7" y="42.7" width="6.6" height="6.6" rx="1" stroke="var(--c)" fill="var(--bg)" stroke-width="1.15"/><rect x="199.7" y="57.7" width="6.6" height="6.6" rx="1" stroke="var(--c)" fill="var(--bg)" stroke-width="1.15"/><rect x="199.7" y="72.7" width="6.6" height="6.6" rx="1" stroke="var(--c)" fill="var(--bg)" stroke-width="1.15"/>
+   <path d="M125 5V87" class="method-wire method-strong"/>
+   <circle cx="9" cy="46" r="5"/><circle cx="244" cy="46" r="5"/>
+   <circle cx="125" cy="46" r="12" class="method-open"/><circle cx="125" cy="46" r="9.5"/>
+   <path d="M122 42V50M128 42V50" stroke="var(--bg)" stroke-width="2.3"/></svg>
+
+   </figure>
+   <div class="method-copy"><h3>Local computation</h3><p>My local job queue, Atlas, saves inputs and results on my Mac. When I restart a job, only unfinished tasks run again.</p></div>
+  </div>
+  <div class="method about-pair">
+   <figure>
+    <svg viewBox="0 0 256 92" role="img" aria-label="Two paths show matching outputs from macOS and a local Linux virtual machine."><path class="method-wire method-strong" d="M9 46C45 46 34 25 73 25H175C214 25 201 46 240 46"/>
+   <path class="method-wire method-strong method-teal" d="M9 46C45 46 34 67 73 67H175C214 67 201 46 240 46"/>
+   <g fill="var(--fg)">
+  <rect x="73" y="16" width="104" height="18" fill="var(--bg)"/>
+  <rect x="76" y="18" width="3.35" height="14"/><rect x="81" y="20" width="1.35" height="10"/><rect x="86" y="20" width="1.35" height="10"/><rect x="91" y="19" width="2.35" height="12"/><rect x="96" y="18" width="3.35" height="14"/><rect x="101" y="20" width="1.35" height="10"/><rect x="106" y="19" width="2.35" height="12"/><rect x="111" y="20" width="1.35" height="10"/><rect x="116" y="18" width="3.35" height="14"/><rect x="121" y="19" width="2.35" height="12"/><rect x="126" y="20" width="1.35" height="10"/><rect x="131" y="20" width="1.35" height="10"/><rect x="136" y="18" width="3.35" height="14"/><rect x="141" y="20" width="1.35" height="10"/><rect x="146" y="19" width="2.35" height="12"/><rect x="151" y="18" width="3.35" height="14"/><rect x="156" y="20" width="1.35" height="10"/><rect x="161" y="19" width="2.35" height="12"/><rect x="166" y="18" width="3.35" height="14"/><rect x="171" y="20" width="1.35" height="10"/>
+ </g><g fill="var(--teal)">
+  <rect x="73" y="58" width="104" height="18" fill="var(--bg)"/>
+  <rect x="76" y="60" width="3.35" height="14"/><rect x="81" y="62" width="1.35" height="10"/><rect x="86" y="62" width="1.35" height="10"/><rect x="91" y="61" width="2.35" height="12"/><rect x="96" y="60" width="3.35" height="14"/><rect x="101" y="62" width="1.35" height="10"/><rect x="106" y="61" width="2.35" height="12"/><rect x="111" y="62" width="1.35" height="10"/><rect x="116" y="60" width="3.35" height="14"/><rect x="121" y="61" width="2.35" height="12"/><rect x="126" y="62" width="1.35" height="10"/><rect x="131" y="62" width="1.35" height="10"/><rect x="136" y="60" width="3.35" height="14"/><rect x="141" y="62" width="1.35" height="10"/><rect x="146" y="61" width="2.35" height="12"/><rect x="151" y="60" width="3.35" height="14"/><rect x="156" y="62" width="1.35" height="10"/><rect x="161" y="61" width="2.35" height="12"/><rect x="166" y="60" width="3.35" height="14"/><rect x="171" y="62" width="1.35" height="10"/>
+ </g>
+   <circle cx="9" cy="46" r="5"/><circle cx="241" cy="46" r="12"/>
+   <path d="M236 43.6h10M236 48.4h10" stroke="var(--bg)" stroke-width="1.8"/></svg>
+    <span class="method-platforms" aria-hidden="true"><span>macOS</span><span>Linux VM</span></span>
+   </figure>
+   <div class="method-copy"><h3>Cross-platform checks</h3><p>To catch platform-specific errors, I compare results from macOS with those from a clean build in a local Ubuntu Linux virtual machine.</p></div>
+  </div>
+  <div class="method about-pair">
+   <figure>
+    <svg viewBox="0 0 256 92" role="img" aria-label="Separate machines run tasks in parallel and return their results for a local check."><g fill="none" stroke-opacity="0.53" stroke-width="0.77">
+   <path d="M10 46C58 46 57 5 91 5H122" stroke="var(--teal)"/>
+   <path d="M128 5H157C193 5 188 46 241 46" stroke="var(--c)"/>
+  </g><g fill="none" stroke-opacity="0.94" stroke-width="1.2">
+   <path d="M10 46C58 46 57 8 91 8H122" stroke="var(--teal)"/>
+   <path d="M128 8H157C193 8 188 46 241 46" stroke="var(--c)"/>
+  </g><g fill="none" stroke-opacity="0.53" stroke-width="0.77">
+   <path d="M10 46C58 46 57 11 91 11H122" stroke="var(--teal)"/>
+   <path d="M128 11H157C193 11 188 46 241 46" stroke="var(--c)"/>
+  </g>
+   <rect x="114" y="2.5" width="23" height="11" rx="2.2" stroke="var(--fg)" stroke-width="1.15" fill="var(--bg)"/>
+   <circle cx="120" cy="8" r="1.55" fill="var(--teal)"/><circle cx="125.5" cy="8" r="1.55"/><circle cx="131" cy="8" r="1.55" fill="var(--c)"/><g fill="none" stroke-opacity="0.53" stroke-width="0.77">
+   <path d="M10 46C58 46 57 24 91 24H122" stroke="var(--teal)"/>
+   <path d="M128 24H157C193 24 188 46 241 46" stroke="var(--c)"/>
+  </g><g fill="none" stroke-opacity="0.94" stroke-width="1.2">
+   <path d="M10 46C58 46 57 27 91 27H122" stroke="var(--teal)"/>
+   <path d="M128 27H157C193 27 188 46 241 46" stroke="var(--c)"/>
+  </g><g fill="none" stroke-opacity="0.53" stroke-width="0.77">
+   <path d="M10 46C58 46 57 30 91 30H122" stroke="var(--teal)"/>
+   <path d="M128 30H157C193 30 188 46 241 46" stroke="var(--c)"/>
+  </g>
+   <rect x="114" y="21.5" width="23" height="11" rx="2.2" stroke="var(--fg)" stroke-width="1.15" fill="var(--bg)"/>
+   <circle cx="120" cy="27" r="1.55" fill="var(--teal)"/><circle cx="125.5" cy="27" r="1.55"/><circle cx="131" cy="27" r="1.55" fill="var(--c)"/><g fill="none" stroke-opacity="0.53" stroke-width="0.77">
+   <path d="M10 46C58 46 57 43 91 43H122" stroke="var(--teal)"/>
+   <path d="M128 43H157C193 43 188 46 241 46" stroke="var(--c)"/>
+  </g><g fill="none" stroke-opacity="0.94" stroke-width="1.2">
+   <path d="M10 46C58 46 57 46 91 46H122" stroke="var(--teal)"/>
+   <path d="M128 46H157C193 46 188 46 241 46" stroke="var(--c)"/>
+  </g><g fill="none" stroke-opacity="0.53" stroke-width="0.77">
+   <path d="M10 46C58 46 57 49 91 49H122" stroke="var(--teal)"/>
+   <path d="M128 49H157C193 49 188 46 241 46" stroke="var(--c)"/>
+  </g>
+   <rect x="114" y="40.5" width="23" height="11" rx="2.2" stroke="var(--fg)" stroke-width="1.15" fill="var(--bg)"/>
+   <circle cx="120" cy="46" r="1.55" fill="var(--teal)"/><circle cx="125.5" cy="46" r="1.55"/><circle cx="131" cy="46" r="1.55" fill="var(--c)"/><g fill="none" stroke-opacity="0.53" stroke-width="0.77">
+   <path d="M10 46C58 46 57 62 91 62H122" stroke="var(--teal)"/>
+   <path d="M128 62H157C193 62 188 46 241 46" stroke="var(--c)"/>
+  </g><g fill="none" stroke-opacity="0.94" stroke-width="1.2">
+   <path d="M10 46C58 46 57 65 91 65H122" stroke="var(--teal)"/>
+   <path d="M128 65H157C193 65 188 46 241 46" stroke="var(--c)"/>
+  </g><g fill="none" stroke-opacity="0.53" stroke-width="0.77">
+   <path d="M10 46C58 46 57 68 91 68H122" stroke="var(--teal)"/>
+   <path d="M128 68H157C193 68 188 46 241 46" stroke="var(--c)"/>
+  </g>
+   <rect x="114" y="59.5" width="23" height="11" rx="2.2" stroke="var(--fg)" stroke-width="1.15" fill="var(--bg)"/>
+   <circle cx="120" cy="65" r="1.55" fill="var(--teal)"/><circle cx="125.5" cy="65" r="1.55"/><circle cx="131" cy="65" r="1.55" fill="var(--c)"/><g fill="none" stroke-opacity="0.53" stroke-width="0.77">
+   <path d="M10 46C58 46 57 81 91 81H122" stroke="var(--teal)"/>
+   <path d="M128 81H157C193 81 188 46 241 46" stroke="var(--c)"/>
+  </g><g fill="none" stroke-opacity="0.94" stroke-width="1.2">
+   <path d="M10 46C58 46 57 84 91 84H122" stroke="var(--teal)"/>
+   <path d="M128 84H157C193 84 188 46 241 46" stroke="var(--c)"/>
+  </g><g fill="none" stroke-opacity="0.53" stroke-width="0.77">
+   <path d="M10 46C58 46 57 87 91 87H122" stroke="var(--teal)"/>
+   <path d="M128 87H157C193 87 188 46 241 46" stroke="var(--c)"/>
+  </g>
+   <rect x="114" y="78.5" width="23" height="11" rx="2.2" stroke="var(--fg)" stroke-width="1.15" fill="var(--bg)"/>
+   <circle cx="120" cy="84" r="1.55" fill="var(--teal)"/><circle cx="125.5" cy="84" r="1.55"/><circle cx="131" cy="84" r="1.55" fill="var(--c)"/>
+   <circle cx="10" cy="46" r="5"/>
+   <circle cx="241" cy="46" r="11" class="method-open"/><circle cx="241" cy="46" r="7.5"/></svg>
+
+   </figure>
+   <div class="method-copy"><h3>Distributed computation</h3><p>I can distribute independent tasks across Google Cloud virtual machines and check locally that each task returns exactly one result.</p></div>
+  </div>
  </section>
  <div class="about-end about-pair">
   <section class="ai-tools" aria-labelledby="ai-title">
@@ -148,7 +320,7 @@ SOFTWARE.
   </section>
   <section class="disclosure" aria-labelledby="review">
    <h2 id="review" class="eyebrow">Responsibility</h2>
-   <p>I’m responsible for what I publish. These papers have not undergone independent peer review. I welcome corrections and criticism.</p>
+   <p>I take responsibility for what I publish. These papers have not undergone independent peer review. I welcome corrections and criticism.</p>
    <a href="https://orcid.org/0009-0005-0184-8323" class="" target="_blank" rel="noopener noreferrer">ORCID 0009-0005-0184-8323</a>
   </section>
  </div></main>
