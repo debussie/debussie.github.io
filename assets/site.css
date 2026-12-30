@@ -504,6 +504,77 @@ dialog h2{padding-right:20px}
  .pe-frame>svg{height:230px;font-size:14px}
 }
 
+.z-nine{container-type:inline-size;color:var(--fg)}
+.z-nine .z-key,.z-nine .z-key span,.z-nine .z-ctrl{display:flex;align-items:center}
+.z-nine .z-key{gap:clamp(13px,3.5cqi,30px);font:400 14px/1.4 var(--sans);margin:0 0 16px}
+.z-nine .z-key span{gap:7px;white-space:nowrap}
+.z-nine .z-key i{display:inline-grid;place-items:center;flex:none;width:15px;height:15px;font:600 12px/1 var(--sans);color:white;border-radius:3px}
+.z-nine .z-key .z-solid{width:11px;height:11px;border-radius:2px;background:#3b8480}
+.z-nine .z-key .z-ring{width:10px;height:10px;border:1.4px solid #819d9e;border-radius:50%}
+.z-nine .z-key .z-dark{background:#12374c}
+.z-nine .z-key .z-add{background:#b75117;font:500 16px/13px var(--sans)}
+.z-nine .z-layout{display:grid;grid-template-columns:minmax(0,1fr) 30%;align-items:center;gap:clamp(20px,4.4cqi,46px);padding:clamp(16px,2.5cqi,26px) clamp(12px,2cqi,22px) clamp(20px,2.8cqi,28px) 0;border-block:1px solid var(--rule)}
+.z-nine svg{display:block}
+.z-nine .z-board{width:100%;max-width:512px;margin:auto;outline-offset:4px;touch-action:manipulation}
+.z-nine .z-board:focus-visible{outline:2px solid var(--teal);border-radius:4px}
+.z-nine .z-label{font:400 13px var(--mono);fill:#48656c;pointer-events:none}
+.z-nine .z-label rect{fill:transparent}
+.z-nine .z-label.z-on{fill:var(--fg);font-weight:600}
+.z-nine .z-label.z-on rect{fill:#deedec}
+.z-nine .z-cell use{pointer-events:none}
+.z-nine.z-ready .z-board [data-bit="0"]{cursor:pointer}
+@media (hover:hover){
+  .z-nine.z-ready .z-board [data-bit="0"]:not(.z-added):hover rect{stroke:#ad4e19;stroke-width:2;rx:4px;fill:#edaf6840}
+}
+.z-nine .z-mini{width:145px;margin:18px auto 0;transform:translateX(-7px)}
+.z-nine .z-mini .z-label{font-weight:400;fill:var(--muted);font-size:12px}
+.z-nine .z-copy{font:400 15px/1.46 var(--sans);color:var(--muted)}
+.z-nine .z-pos{font:500 13px/1.5 var(--mono);color:#9c4518}
+.z-nine .z-copy strong{display:block;font:400 clamp(23px,3.7cqi,32px)/1.14 var(--serif);color:var(--fg);letter-spacing:-.025em;margin:8px 0 10px}
+.z-nine .z-ctrl{margin-top:22px;justify-content:space-between;gap:12px;font-size:14px;line-height:1.25}
+.z-nine .z-ctrl button{color:var(--teal);min-height:40px;text-underline-offset:4px}
+.z-nine .z-ctrl .z-next{border:1px solid #a3c8c5;font-weight:500;padding:9px 12px;border-radius:5px}
+.z-nine .z-ctrl .z-next:hover{background:var(--fog)}
+.z-nine .z-ctrl .z-home:enabled{text-decoration:underline}
+.z-nine .z-ctrl button:disabled{color:var(--muted);opacity:.72;cursor:default}
+.z-nine .z-next span{margin-left:4px}
+.z-nine #z-guide{font:400 14px/1.5 var(--sans);color:var(--teal);margin:13px 0 0}
+.z-nine figcaption{font-size:15px;max-width:85ch}
+@container(max-width:705px){
+ .z-nine .z-layout{grid-template-columns:1fr;gap:14px;padding:16px 0}
+ .z-nine .z-board{max-width:454px}
+ .z-nine .z-aside{max-width:454px;width:100%;margin:auto}
+ .z-nine .z-readout{border-top:1px solid var(--rule);padding-top:15px;display:grid;grid-template-columns:1fr 32%;align-items:center;gap:14px}
+ .z-nine .z-copy{font-size:14px}
+ .z-nine .z-copy strong{font-size:clamp(20px,6.6cqi,27px);margin:4px 0 6px}
+ .z-nine .z-pos{font-size:12px}
+ .z-nine .z-mini{margin:0;transform:none;width:100%}
+ .z-nine .z-ctrl{margin-top:14px}
+ .z-nine .z-key{justify-content:center;font-size:13px;gap:3.2cqi}
+ .z-nine .z-key span{gap:5px}
+ .z-nine .z-board .z-label{font-size:14px}
+}
+@container(max-width:375px){
+ .z-nine .z-key{font-size:12px;gap:0;justify-content:space-between}
+ .z-nine .z-key span{gap:4px}
+ .z-nine .z-board .z-label{font-size:15px}
+ .z-nine .z-copy{font-size:13px}
+ .z-nine .z-readout{gap:8px}
+ .z-nine .z-mini .z-label{font-size:14px}
+}
+@container(max-width:309px){
+ .z-nine .z-key{display:grid;grid-template-columns:1fr 1.25fr;gap:8px 18px;justify-content:center;max-width:232px;margin-inline:auto}
+ .z-nine .z-pos{font-size:11px}
+}
+@media print{
+ .z-nine .z-action{display:none!important}
+ .z-nine .z-layout{grid-template-columns:65% 31%;gap:4%;padding:12px 0}
+ .z-nine .z-readout{display:block;border:0;padding:0}
+ .z-nine .z-mini{width:104px;margin:10px auto}
+ .z-nine .z-copy strong{font-size:20px}
+ .z-nine .z-key{display:flex;justify-content:flex-start;gap:12px;max-width:none}
+}
+
 #interactive .mx {container-type:inline-size; color:#122f41; text-align:left; margin:0; padding:0}
 #interactive .mx * {box-sizing:border-box}
 #interactive .mx p {font:inherit; margin:0}
